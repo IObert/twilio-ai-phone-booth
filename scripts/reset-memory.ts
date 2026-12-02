@@ -1,4 +1,6 @@
-import "dotenv/config";
+import { loadEnv } from "../loadEnv.ts";
+
+loadEnv();
 
 const phoneArg = process.argv[2];
 if (!phoneArg) {
